@@ -1,4 +1,4 @@
-**`Room`**s are an integral part of any text adventure, as they are the setting's primary building blocks. Many aspects of a game's atmosphere and environment can be conveyed through their descriptions, and many of the interactions that occur during play are mediated through **`Room`**s in some way or another. Also, the size of a **`Room`** is (typically) the standard distance that a user can see, as things outside the **`Room`** are not (usually) visible.
+**`Room`**s are an integral part of any text adventure, as they are the setting's primary building blocks. Many aspects of a game's atmosphere and environment can be conveyed through their descriptions, and many of the interactions that occur during play are mediated through rooms in some way or another. Also, the size of a room is (typically) the standard distance that a user can see, as things outside the room are not (usually) visible.
 
 Like many other common object definitions, **`Room`** has a `template`, which I have reproduced below (from [en_us.h](www.tads.org/t3doc/doc/libref/source/en_us.h.html#87)) for convenience.
 
