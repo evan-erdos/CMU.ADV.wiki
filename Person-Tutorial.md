@@ -13,7 +13,7 @@ Actor template 'vocabWords' 'name' @location? "npcDesc";
 
 Which I have redefined in [macros.h][] for anyone who wishes to put fewer properties in the template than the above template allows, which I have also pasted below.
 
-```
+```c
 /** `Person` : **`template`**
  *
  * Reorganizes the usual `Person` `template`
@@ -107,4 +107,4 @@ person_example_list : ShuffledEventList
 The above uses the `template` defined in [macros.h], but use whichever you please.
 Also making an appearance is the **`ShuffledEventList`**, which is an invaluable resource when trying to print dynamic, believable output from NPCs.
 
-[macros.h]: <github.com/evan-erdos/cmu-adv/>
+[macros.h]: <https://github.com/evan-erdos/cmu-adv/blob/master/src/macros.h>
