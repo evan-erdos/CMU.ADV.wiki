@@ -1,12 +1,10 @@
 Tutorial!
 
-In the file `/Tutorial/tutorial.t`, I've really gone to town with the comments, and elsewhere in that folder are some simple templates for `Person`s and `Room`s and whatnot that you can start from if you want to write some part of your CMU experience into the official Text Adventure!
+If you're reading this tutorial, I assume that you'd like to become rich and famous, (i.e., you're one of the people who want to be in the game, but you haven't hacked enough mainframes to have added your story in already).
 
-If you're reading this tutorial, I assume that you'd like to become rich and famous, (i.e., you're one of the people who want to be in the game, but aren't hacking the mainframe enough to have added themselves in already).
+You can add yourself in as a person, put something somewhere on campus, or add your dorm room. There are no rules, aside from not breaking anything / adding comments that say obnoxious things.
 
-You can add yourself in as a person, put something somewhere on campus, &/| add your dorm room. There are no rules, aside from not breaking anything / adding comments that say obnoxious things.
-
-To help you more easily differentiate the explanation text from code, e.g., names of classes, properties and the like, any valid code will appear in \`backticks\`, such that when I put a real tutorial on my website, it will show up as code blocks, rendered by Markdown.
+To make it easy to differentiate explanation text from code, e.g., names of classes, properties and the like, any valid code will appear in \`backticks\`. 
 
 For example: `initSpecialDesc` is a special property, and will be in backticks, its explanation will not be.
 
