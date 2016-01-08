@@ -22,9 +22,10 @@ First, an anti-example.
 
 ```coffee
 room : Room, RandomFiringScript, WhateverElse 'Harold\'s Dorm' 'the dorm room'
-"It's a standard-issue dwelling: there's random furniture crammed into all sorts of odd angles, and the 
-effects of a roommate you haven't seen in months, not including his wallet, unfortunately.\bWhen you look
-at this room, you exclaim, <q>Wow, I live here!<q> "
+"It's a standard-issue dwelling: there's random furniture crammed into all sorts 
+of odd angles, and the effects of a roommate you haven't seen in months, not 
+including his wallet, unfortunately.\bWhen you look at this room, you exclaim, 
+<q>Wow, I live here!<q> "
     out = root_door_0
     west asExit(out)
 ;
@@ -34,9 +35,11 @@ The above is pretty sloppy. While **`Room`** probably should not inherit from **
 
 ```coffee
 + drafting_table : Surface, Fixture 'desk/desks/table/surface' 'desk'
-"You've been using this old-style drafting table as a desk for as long as you've needed a desk. It's edged
-with a dented but sturdy aluminum frame. It has a hefty steel pivot, its arc stretching 135° or more. Four 
-triangularly trussed legs extend to spherical rubber feet which match perfectly your dented floor.";
+"You've been using this old-style drafting table as a desk for as long as 
+you've needed a desk. It's edged with a dented but sturdy aluminum frame. 
+It has a hefty steel pivot, its arc stretching 135° or more. Four 
+triangularly trussed legs extend to spherical rubber feet which match 
+perfectly your dented floor.";
 ```
 
 The desk has no other properties, and this looks OK with the semicolon.
@@ -48,8 +51,9 @@ Even if a description doesn't have characters it needs to escape, the triple-quo
 room : Room, RandomFiringScript, WhateverElse
 '''Harold\'s Dorm''' 'the dorm room'
 """
-It's a standard-issue dwelling: there's random furniture crammed into all sorts of odd angles, and the 
-effects of a roommate you haven't seen in months, not including his wallet, unfortunately.
+It's a standard-issue dwelling: there's random furniture crammed 
+into all sorts of odd angles, and the effects of a roommate you 
+haven't seen in months, not including his wallet, unfortunately.
 
 When you look at this room, you exclaim, "Wow, I live here!" 
 """ {
@@ -60,9 +64,11 @@ When you look at this room, you exclaim, "Wow, I live here!"
 + drafting_table : Surface, Fixture
 'desk/desks/table/surface' 'desk'
 """
-You've been using this old-style drafting table as a desk for as long as you've needed a desk. It's edged 
-with a dented but sturdy aluminum frame. It has a hefty steel pivot, its arc stretching 135° or more. Four 
-triangularly trussed legs extend to spherical rubber feet which match perfectly your dented floor.
+You've been using this old-style drafting table as a desk for as
+long as you've needed a desk. It's edged with a dented but sturdy 
+aluminum frame. It has a hefty steel pivot, its arc stretching 
+135° or more. Four triangularly trussed legs extend to spherical 
+rubber feet which match perfectly your dented floor.
 """;
 ```
 
