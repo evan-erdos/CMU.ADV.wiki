@@ -11,16 +11,6 @@ A **`Person`** can be one of the most complicated construct in a game (or they c
 Actor template 'vocabWords' 'name' @location? "npcDesc";
 ```
 
-Which I have redefined in [macros.h][] for anyone who wishes to put fewer properties in the template than the above template allows, which I have also pasted below.
-
-```c
-/** `Person` : **`template`**
- *
- * Reorganizes the usual `Person` `template`
- **/
-Person template 'name' @location? "desc";
-```
-
 Whether or not you use `templates` is up to you, however it does touch on what the most common properties of a **`Person`** are:
 - `name` is an override property, inherited from **`Thing`**. It does what usual names do.
 - `vocabWords` is either a usual **`regex`** or some sort of knockoff, but in most use cases, you don't really need to be using full negative lookbehinds and capturing groups and whatnot when trying to name someone. Anyways, if an input string matches this, then the interpreter knows that this instance of a **`Person`** is the subject.
@@ -29,13 +19,19 @@ Whether or not you use `templates` is up to you, however it does touch on what t
 
 All of these properties can be put after the Person's instance name and type declarations, as seen in the example definition below.
 
-```c
+```coffee
 /** `person_example` : **`Person`**
  *
  * This is a basic setup for a person.
  **/
-person_example : Person 'John Cena' @dh_entrance
-"This is the description of this person. " {
+person_example : Person 
+'person/man/that guy/him'
+'John Cena' @dh_entrance
+"""
+This is the description of this person. Long or complicated 
+descriptions and texts should be triple-quoted, especially if
+they contain many characters which need to be escaped.
+""" {
 
 
     /** `initSpecialDesc`
@@ -72,17 +68,6 @@ person_example : Person 'John Cena' @dh_entrance
      * precise nature of what it will do is described below).
      **/
     specialDesc { person_example_list.doScript(); }
-
-
-    /** `vocabWords`
-     *
-     * This pseudo-regex pattern is what allows users to type 
-     * something similar to either **examine cool kid** or 
-     * **look at ben scott**, and since `ben_scott` matches
-     * `/cool kid/`, these two seemingly disparate commands 
-     * have the same effect.
-     **/
-    vocabWords = 'person/man/that guy/him';
 }
 
 /** `ShuffledEventList`
@@ -94,17 +79,13 @@ person_example : Person 'John Cena' @dh_entrance
  * pretty useful `template`.
  **/
 person_example_list : ShuffledEventList
-    ['These descriptions will be printed in sequence.',
-     'One after the other, linearly.']
-    ['These will not appear linearly.',
-     'These will appear in an almost random order.',
-     'This will only happen after the first list of descriptions is exhausted.',
-     'This format is suprisingly useful when trying to write complicated events and interactions, as it lends a sense of randomness to the game.',
-     'Being that this is "Shuffled" not "Random", and given the nature of these games, it will not print the same element twice in a row. This makes things more believeable for the reader.'];
-
+['These descriptions will be printed in sequence.',
+ 'One after the other, linearly.']
+['These will not appear linearly.',
+ 'These will appear in an almost random order.',
+ 'This will only happen after the first list of is exhausted.',
+ 'This format is useful when writing complicated interactions.',
+ 'It lends a sense of randomness to the game.'];
 ```
 
-The above uses the `template` defined in [macros.h], but use whichever you please.
 Also making an appearance is the **`ShuffledEventList`**, which is an invaluable resource when trying to print dynamic, believable output from NPCs.
-
-[macros.h]: <https://github.com/evan-erdos/cmu-adv/blob/master/src/macros.h>
