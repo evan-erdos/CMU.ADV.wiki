@@ -19,7 +19,7 @@ options:
 
 To use this shell script at all, you need to have [TADS3][] installed (e.g., `t3make` and `frob`), and if you want to use the `--qtads` flag, you probably need to be running OS X, and [QTads][] should exist somewhere on your hard drive.
 
-[build]: <https://github.com/evan-erdos/CMU.ADV/blob/master/build>
+[build]: <https://gist.github.com/evan-erdos/d9ddf0636a975efaba80>
 [TADS3]: <http://www.tads.org/tads3.htm>
 [QTads]: <http://qtads.sourceforge.net>
 
