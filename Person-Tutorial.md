@@ -19,7 +19,7 @@ Whether or not you use `templates` is up to you, however it does touch on what t
 
 All of these properties can be put after the Person's instance name and type declarations, as seen in the example definition below.
 
-```coffee
+```c
 /** `person_example` : **`Person`**
  *
  * This is a basic setup for a person.
