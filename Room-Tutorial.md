@@ -28,10 +28,16 @@ All of these properties can be put after the room's instance name and type decla
  * prevent it from screwing with the real rooms elsewhere in
  * the build.
  **/
-room_example : Room 'Room Example' 'that room over there'
-"This is definitely a room, with all of the usual... room trimmings. " {
+room_example : Room 
+'Room Example' 'that room over there'
+"""
+This is definitely a room, with all of the usual... room 
+trimmings. Rooms typically have longer descriptions than most
+other objects, and as a convention, they should be triple-
+quoted, unless they're really short.
+""" {
 
-    north = room_that_is_north_from_here; // north of here!
+    north = room_that_is_north_from_here; // north!
     south = the_south; // south of here!
     se = another_room_southeast; // southeast of here!
     down = weird_ladder; // down the hatch!
@@ -44,10 +50,14 @@ room_example : Room 'Room Example' 'that room over there'
  **/
 + weird_ladder : Lockable, SecretDoor
 '(metal) grate/grating/hatch' 'metal grating'
-"A metal grating is set in the ground here, as well. " { isLocked = true; }
-
+"""
+A metal grating is set in the ground here, as well. 
+An inscription on the handle reads, "Big Joe's Grate LLC".
+""";
 ```
 
-Some best practices for rooms might include putting the `desc` on its own line, or maybe even using one line each if the `roomName`, `destName`, etc., are extremely long for some reason. I would also maybe not have full-on doc comments for insignificant rooms, or for "weird ladders", they're just here as examples for the sorts of documentation comments you might feel like putting on really important things.
+Some best practices for rooms include using one line each if the `roomName`, `destName`, etc., are extremely long for some reason. I would also maybe not have full-on doc comments for insignificant rooms, or for "weird ladders", they're just here as examples for the sorts of documentation comments you might feel like putting on really important things. 
+
+Room descriptions, however, should almost always be triple quoted. It's much cleaner, easier to read, and also removes the need for any character escaping, and you don't need to use `\n` either.
 
 For a more in-depth study on **`Room`**s, I recommend some of the tutorials which can be found on the [TADS 3 Bookshelf](www.tads.org/t3doc/doc/index.htm), particularly the [Tour Guide](http://www.tads.org/t3doc/doc/tourguide/index.html) for the usual programmer, and the [Reference Manual](http://www.tads.org/t3doc/doc/libref/) for the *real* programmers.
