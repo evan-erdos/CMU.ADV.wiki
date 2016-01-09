@@ -49,7 +49,7 @@ Even if a description doesn't have characters it needs to escape, the triple-quo
 
 ```coffee
 room : Room, RandomFiringScript, WhateverElse
-'''Harold\'s Dorm''' 'the dorm room'
+'''Harold's Dorm''' 'the dorm room'
 """
 It's a standard-issue dwelling: there's random furniture crammed 
 into all sorts of odd angles, and the effects of a roommate you 
